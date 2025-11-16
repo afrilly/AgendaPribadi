@@ -1,0 +1,50 @@
+[
+    {
+        "prioritas": "Rendah",
+        "tanggal": "Nov 17, 2025",
+        "deskripsi": "rapat evaluasi kegiatan seminar",
+        "judul": "Rapat"
+    },
+    {
+        "prioritas": "Rendah",
+        "tanggal": "2025-11-21",
+        "deskripsi": "rapat evaluasi kegiatan seminar",
+        "judul": "rapat "
+    },
+    {
+        "prioritas": "Rendah",
+        "tanggal": "2025-11-08",
+        "deskripsi": "evaluasi",
+        "judul": "rapat "
+    },
+    {
+        "prioritas": "Rendah",
+        "tanggal": "2025-11-24",
+        "deskripsi": "uts mata kuliah visual 3",
+        "judul": "uts"
+    },
+    {
+        "prioritas": "Sedang",
+        "tanggal": "2025-11-28",
+        "deskripsi": "merayakan ulang tahun dina di kampus",
+        "judul": "Ulang tahun"
+    },
+    {
+        "prioritas": "Sedang",
+        "tanggal": "2025-11-29",
+        "deskripsi": "liburan ke labuan bajo",
+        "judul": "liburan"
+    },
+    {
+        "prioritas": "Tinggi",
+        "tanggal": "2025-11-24",
+        "deskripsi": "uas matakuliah pbo membuat project",
+        "judul": "UAS"
+    },
+    {
+        "prioritas": "Sedang",
+        "tanggal": "2025-11-23",
+        "deskripsi": "liburan ke bali bersama teman kampus selama 7 hari",
+        "judul": "Liburan"
+    }
+]
